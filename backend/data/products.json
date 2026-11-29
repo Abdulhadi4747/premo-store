@@ -1,0 +1,3558 @@
+[
+ {
+  "sku": 1001,
+  "name": "iPhone 16 Pro Max (256GB)",
+  "brand": "Apple",
+  "category": "Mobile Phones",
+  "price": 489999,
+  "oldPrice": 509999,
+  "stock": 3,
+  "description": "iPhone 16 Pro Max (256GB) by Apple. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.9\" Super Retina XDR",
+   "48MP Fusion camera",
+   "A18 Pro chip",
+   "USB-C, titanium design"
+  ],
+  "image": "/products/1001-1.jpg",
+  "images": [
+   "/products/1001-1.jpg"
+  ]
+ },
+ {
+  "sku": 1002,
+  "name": "iPhone 16 (128GB)",
+  "brand": "Apple",
+  "category": "Mobile Phones",
+  "price": 324999,
+  "oldPrice": null,
+  "stock": 10,
+  "description": "iPhone 16 (128GB) by Apple. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.1\" Super Retina XDR",
+   "48MP Fusion camera",
+   "A18 chip",
+   "Camera Control button"
+  ],
+  "image": "/products/1002-1.jpg",
+  "images": [
+   "/products/1002-1.jpg"
+  ]
+ },
+ {
+  "sku": 1003,
+  "name": "iPhone 15 Pro Max (256GB) Natural Titanium",
+  "brand": "Apple",
+  "category": "Mobile Phones",
+  "price": 429999,
+  "oldPrice": 449999,
+  "stock": 17,
+  "description": "iPhone 15 Pro Max (256GB) Natural Titanium by Apple. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.7\" Super Retina XDR, ProMotion",
+   "48MP camera, 5x telephoto",
+   "A17 Pro chip",
+   "Titanium design, USB-C"
+  ],
+  "image": "/products/1003-1.jpg",
+  "images": [
+   "/products/1003-1.jpg"
+  ]
+ },
+ {
+  "sku": 1004,
+  "name": "Galaxy S24 Ultra (12GB / 256GB)",
+  "brand": "Samsung",
+  "category": "Mobile Phones",
+  "price": 399999,
+  "oldPrice": 429999,
+  "stock": 24,
+  "description": "Galaxy S24 Ultra (12GB / 256GB) by Samsung. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.8\" QHD+ AMOLED, 120Hz",
+   "200MP camera, 5x zoom",
+   "Built-in S Pen",
+   "5000mAh battery"
+  ],
+  "image": "/products/1004-1.jpg",
+  "images": [
+   "/products/1004-1.jpg"
+  ]
+ },
+ {
+  "sku": 1005,
+  "name": "Galaxy S24 (8GB / 256GB)",
+  "brand": "Samsung",
+  "category": "Mobile Phones",
+  "price": 229999,
+  "oldPrice": 249999,
+  "stock": 3,
+  "description": "Galaxy S24 (8GB / 256GB) by Samsung. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.2\" Dynamic AMOLED 2X, 120Hz",
+   "50MP triple camera, 3x zoom",
+   "Galaxy AI features",
+   "4000mAh battery"
+  ],
+  "image": "/products/1005-1.jpg",
+  "images": [
+   "/products/1005-1.jpg"
+  ]
+ },
+ {
+  "sku": 1006,
+  "name": "Galaxy A55 5G (8GB / 256GB)",
+  "brand": "Samsung",
+  "category": "Mobile Phones",
+  "price": 104999,
+  "oldPrice": 114999,
+  "stock": 10,
+  "description": "Galaxy A55 5G (8GB / 256GB) by Samsung. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.6\" Super AMOLED, 120Hz",
+   "50MP main camera",
+   "5000mAh battery",
+   "IP67 water resistant"
+  ],
+  "image": "/products/1006-1.jpg",
+  "images": [
+   "/products/1006-1.jpg"
+  ]
+ },
+ {
+  "sku": 1007,
+  "name": "Galaxy A35 5G (8GB / 256GB)",
+  "brand": "Samsung",
+  "category": "Mobile Phones",
+  "price": 84999,
+  "oldPrice": null,
+  "stock": 17,
+  "description": "Galaxy A35 5G (8GB / 256GB) by Samsung. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.6\" Super AMOLED",
+   "50MP OIS camera",
+   "5000mAh battery",
+   "25W charging"
+  ],
+  "image": "/products/1007-1.jpg",
+  "images": [
+   "/products/1007-1.jpg"
+  ]
+ },
+ {
+  "sku": 1008,
+  "name": "Pixel 9 Pro (16GB / 256GB)",
+  "brand": "Google",
+  "category": "Mobile Phones",
+  "price": 329999,
+  "oldPrice": null,
+  "stock": 24,
+  "description": "Pixel 9 Pro (16GB / 256GB) by Google. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.3\" Super Actua LTPO display",
+   "50MP triple camera, 5x telephoto",
+   "Tensor G4 chip with Gemini AI",
+   "7 years of updates"
+  ],
+  "image": "/products/1008-1.jpg",
+  "images": [
+   "/products/1008-1.jpg"
+  ]
+ },
+ {
+  "sku": 1009,
+  "name": "Xiaomi 14T Pro (12GB / 512GB)",
+  "brand": "Xiaomi",
+  "category": "Mobile Phones",
+  "price": 219999,
+  "oldPrice": 239999,
+  "stock": 3,
+  "description": "Xiaomi 14T Pro (12GB / 512GB) by Xiaomi. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.67\" AMOLED, 144Hz",
+   "Leica 50MP camera",
+   "120W HyperCharge",
+   "Dimensity 9300+"
+  ],
+  "image": "/products/1009-1.jpg",
+  "images": [
+   "/products/1009-1.jpg"
+  ]
+ },
+ {
+  "sku": 1010,
+  "name": "Redmi Note 13 Pro (8GB / 256GB)",
+  "brand": "Xiaomi",
+  "category": "Mobile Phones",
+  "price": 79999,
+  "oldPrice": null,
+  "stock": 10,
+  "description": "Redmi Note 13 Pro (8GB / 256GB) by Xiaomi. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.67\" AMOLED, 120Hz",
+   "200MP main camera",
+   "67W fast charging",
+   "5000mAh battery"
+  ],
+  "image": "/products/1010-1.jpg",
+  "images": [
+   "/products/1010-1.jpg"
+  ]
+ },
+ {
+  "sku": 1011,
+  "name": "Redmi Note 13 (8GB / 256GB)",
+  "brand": "Xiaomi",
+  "category": "Mobile Phones",
+  "price": 59999,
+  "oldPrice": null,
+  "stock": 17,
+  "description": "Redmi Note 13 (8GB / 256GB) by Xiaomi. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.67\" AMOLED, 120Hz",
+   "108MP main camera",
+   "33W fast charging",
+   "5000mAh battery"
+  ],
+  "image": "/products/1011-1.jpg",
+  "images": [
+   "/products/1011-1.jpg"
+  ]
+ },
+ {
+  "sku": 1012,
+  "name": "Vivo V30 (12GB / 256GB)",
+  "brand": "Vivo",
+  "category": "Mobile Phones",
+  "price": 149999,
+  "oldPrice": 159999,
+  "stock": 24,
+  "description": "Vivo V30 (12GB / 256GB) by Vivo. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.78\" AMOLED, 120Hz",
+   "50MP Aura Light camera",
+   "80W FlashCharge",
+   "5000mAh battery"
+  ],
+  "image": "/products/1012-1.jpg",
+  "images": [
+   "/products/1012-1.jpg"
+  ]
+ },
+ {
+  "sku": 1013,
+  "name": "Vivo Y100 (8GB / 256GB)",
+  "brand": "Vivo",
+  "category": "Mobile Phones",
+  "price": 69999,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Vivo Y100 (8GB / 256GB) by Vivo. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.67\" AMOLED",
+   "50MP camera",
+   "80W fast charging",
+   "IP54 dust and water resistant"
+  ],
+  "image": "/products/1013-1.jpg",
+  "images": [
+   "/products/1013-1.jpg"
+  ]
+ },
+ {
+  "sku": 1014,
+  "name": "Oppo Reno 12F 5G (8GB / 256GB)",
+  "brand": "Oppo",
+  "category": "Mobile Phones",
+  "price": 89999,
+  "oldPrice": null,
+  "stock": 10,
+  "description": "Oppo Reno 12F 5G (8GB / 256GB) by Oppo. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.67\" AMOLED, 120Hz",
+   "50MP AI camera",
+   "45W SUPERVOOC",
+   "5000mAh battery"
+  ],
+  "image": "/products/1014-1.jpg",
+  "images": [
+   "/products/1014-1.jpg"
+  ]
+ },
+ {
+  "sku": 1015,
+  "name": "Oppo A3 (6GB / 128GB)",
+  "brand": "Oppo",
+  "category": "Mobile Phones",
+  "price": 49999,
+  "oldPrice": 54999,
+  "stock": 17,
+  "description": "Oppo A3 (6GB / 128GB) by Oppo. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.67\" display, 90Hz",
+   "50MP AI camera",
+   "45W SUPERVOOC",
+   "Military-grade toughness"
+  ],
+  "image": "/products/1015-1.jpg",
+  "images": [
+   "/products/1015-1.jpg"
+  ]
+ },
+ {
+  "sku": 1016,
+  "name": "Infinix Note 40 (8GB / 256GB)",
+  "brand": "Infinix",
+  "category": "Mobile Phones",
+  "price": 54999,
+  "oldPrice": null,
+  "stock": 24,
+  "description": "Infinix Note 40 (8GB / 256GB) by Infinix. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.78\" AMOLED, 120Hz",
+   "108MP main camera",
+   "45W charging + wireless charging",
+   "5000mAh battery"
+  ],
+  "image": "/products/1016-1.jpg",
+  "images": [
+   "/products/1016-1.jpg"
+  ]
+ },
+ {
+  "sku": 1017,
+  "name": "Infinix Hot 50 (8GB / 128GB)",
+  "brand": "Infinix",
+  "category": "Mobile Phones",
+  "price": 39999,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Infinix Hot 50 (8GB / 128GB) by Infinix. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.78\" display, 120Hz",
+   "50MP camera",
+   "5000mAh battery",
+   "18W charging"
+  ],
+  "image": "/products/1017-1.jpg",
+  "images": [
+   "/products/1017-1.jpg"
+  ]
+ },
+ {
+  "sku": 1018,
+  "name": "Tecno Camon 30 (8GB / 256GB)",
+  "brand": "Tecno",
+  "category": "Mobile Phones",
+  "price": 69999,
+  "oldPrice": 74999,
+  "stock": 10,
+  "description": "Tecno Camon 30 (8GB / 256GB) by Tecno. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.78\" AMOLED, 120Hz",
+   "50MP OIS camera",
+   "70W fast charging",
+   "5000mAh battery"
+  ],
+  "image": "/products/1018.svg",
+  "images": [
+   "/products/1018.svg"
+  ]
+ },
+ {
+  "sku": 1019,
+  "name": "Tecno Spark 20 Pro (8GB / 256GB)",
+  "brand": "Tecno",
+  "category": "Mobile Phones",
+  "price": 41999,
+  "oldPrice": 45999,
+  "stock": 17,
+  "description": "Tecno Spark 20 Pro (8GB / 256GB) by Tecno. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.78\" display, 120Hz",
+   "108MP main camera",
+   "33W fast charging",
+   "5000mAh battery"
+  ],
+  "image": "/products/1019-1.jpg",
+  "images": [
+   "/products/1019-1.jpg"
+  ]
+ },
+ {
+  "sku": 1020,
+  "name": "Realme 12 Pro 5G (12GB / 256GB)",
+  "brand": "Realme",
+  "category": "Mobile Phones",
+  "price": 94999,
+  "oldPrice": null,
+  "stock": 24,
+  "description": "Realme 12 Pro 5G (12GB / 256GB) by Realme. Genuine smartphone with box, charger and official warranty.",
+  "specs": [
+   "6.7\" curved AMOLED, 120Hz",
+   "50MP Sony camera with 2x portrait zoom",
+   "67W SUPERVOOC",
+   "Vegan leather design"
+  ],
+  "image": "/products/1020-1.jpg",
+  "images": [
+   "/products/1020-1.jpg"
+  ]
+ },
+ {
+  "sku": 2001,
+  "name": "Rolex Submariner Date 41mm",
+  "brand": "Rolex",
+  "category": "Watches",
+  "price": 3950000,
+  "oldPrice": null,
+  "stock": 1,
+  "description": "Rolex Submariner Date 41mm by Rolex. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Oystersteel case and bracelet",
+   "Black Cerachrom bezel",
+   "Calibre 3235 automatic",
+   "Water resistant to 300m"
+  ],
+  "image": "/products/2001-1.jpg",
+  "images": [
+   "/products/2001-1.jpg"
+  ]
+ },
+ {
+  "sku": 2002,
+  "name": "Rolex Datejust 36",
+  "brand": "Rolex",
+  "category": "Watches",
+  "price": 2850000,
+  "oldPrice": null,
+  "stock": 2,
+  "description": "Rolex Datejust 36 by Rolex. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Oystersteel, domed bezel",
+   "Silver sunray dial",
+   "Calibre 3235 automatic",
+   "Oyster bracelet"
+  ],
+  "image": "/products/2002-1.jpg",
+  "images": [
+   "/products/2002-1.jpg"
+  ]
+ },
+ {
+  "sku": 2003,
+  "name": "Rolex Explorer 40",
+  "brand": "Rolex",
+  "category": "Watches",
+  "price": 2650000,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Rolex Explorer 40 by Rolex. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "40mm Oystersteel",
+   "Black dial with 3-6-9 numerals",
+   "Calibre 3230 automatic",
+   "Water resistant to 100m"
+  ],
+  "image": "/products/2003-1.jpg",
+  "images": [
+   "/products/2003-1.jpg"
+  ]
+ },
+ {
+  "sku": 2004,
+  "name": "Rolex Day-Date 40 Yellow Gold",
+  "brand": "Rolex",
+  "category": "Watches",
+  "price": 11500000,
+  "oldPrice": null,
+  "stock": 1,
+  "description": "Rolex Day-Date 40 Yellow Gold by Rolex. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "18 ct yellow gold, fluted bezel",
+   "Green ombré dial with Roman numerals",
+   "President bracelet",
+   "Calibre 3255 automatic"
+  ],
+  "image": "/products/2004-1.jpg",
+  "images": [
+   "/products/2004-1.jpg"
+  ]
+ },
+ {
+  "sku": 2005,
+  "name": "Rado Captain Cook Automatic Gold",
+  "brand": "Rado",
+  "category": "Watches",
+  "price": 695000,
+  "oldPrice": 745000,
+  "stock": 6,
+  "description": "Rado Captain Cook Automatic Gold by Rado. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "42mm gold-tone PVD steel",
+   "Green dial and ceramic bezel",
+   "80-hour power reserve",
+   "Water resistant to 300m"
+  ],
+  "image": "/products/2005-1.jpg",
+  "images": [
+   "/products/2005-1.jpg"
+  ]
+ },
+ {
+  "sku": 2006,
+  "name": "Rado True Square Skeleton Automatic",
+  "brand": "Rado",
+  "category": "Watches",
+  "price": 980000,
+  "oldPrice": null,
+  "stock": 13,
+  "description": "Rado True Square Skeleton Automatic by Rado. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Black high-tech ceramic case",
+   "Open skeleton dial",
+   "Swiss automatic movement",
+   "Rubber strap"
+  ],
+  "image": "/products/2006-1.jpg",
+  "images": [
+   "/products/2006-1.jpg"
+  ]
+ },
+ {
+  "sku": 2007,
+  "name": "Rado DiaStar Original Gold",
+  "brand": "Rado",
+  "category": "Watches",
+  "price": 245000,
+  "oldPrice": null,
+  "stock": 20,
+  "description": "Rado DiaStar Original Gold by Rado. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Iconic DiaStar case",
+   "Gold-tone dial with stone markers",
+   "Day-date display",
+   "Automatic movement"
+  ],
+  "image": "/products/2007-1.jpg",
+  "images": [
+   "/products/2007-1.jpg"
+  ]
+ },
+ {
+  "sku": 2008,
+  "name": "Omega Seamaster Diver 300M Two-Tone",
+  "brand": "Omega",
+  "category": "Watches",
+  "price": 2450000,
+  "oldPrice": null,
+  "stock": 2,
+  "description": "Omega Seamaster Diver 300M Two-Tone by Omega. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "42mm steel and Sedna gold",
+   "Black wave dial",
+   "Co-Axial Master Chronometer",
+   "Water resistant to 300m"
+  ],
+  "image": "/products/2008-1.jpg",
+  "images": [
+   "/products/2008-1.jpg"
+  ]
+ },
+ {
+  "sku": 2009,
+  "name": "Omega Speedmaster Moonwatch",
+  "brand": "Omega",
+  "category": "Watches",
+  "price": 1950000,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Omega Speedmaster Moonwatch by Omega. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Manual-winding chronograph",
+   "Hesalite crystal",
+   "Calibre 3861",
+   "The watch worn on the Moon"
+  ],
+  "image": "/products/2009-1.jpg",
+  "images": [
+   "/products/2009-1.jpg"
+  ]
+ },
+ {
+  "sku": 2010,
+  "name": "TAG Heuer Carrera Chronograph Skeleton",
+  "brand": "TAG Heuer",
+  "category": "Watches",
+  "price": 1850000,
+  "oldPrice": null,
+  "stock": 1,
+  "description": "TAG Heuer Carrera Chronograph Skeleton by TAG Heuer. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "44mm black ceramic bezel",
+   "Open skeleton dial with red accents",
+   "Heuer 02 automatic",
+   "Red rubber strap"
+  ],
+  "image": "/products/2010-1.jpg",
+  "images": [
+   "/products/2010-1.jpg"
+  ]
+ },
+ {
+  "sku": 2011,
+  "name": "Galaxy Watch 7 (40mm) Green",
+  "brand": "Samsung",
+  "category": "Watches",
+  "price": 69999,
+  "oldPrice": 79999,
+  "stock": 20,
+  "description": "Galaxy Watch 7 (40mm) Green by Samsung. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Super AMOLED display",
+   "BioActive health sensor",
+   "Sleep coaching",
+   "Wear OS with Galaxy AI"
+  ],
+  "image": "/products/2011-1.jpg",
+  "images": [
+   "/products/2011-1.jpg"
+  ]
+ },
+ {
+  "sku": 2012,
+  "name": "Galaxy Watch 7 (40mm) Cream",
+  "brand": "Samsung",
+  "category": "Watches",
+  "price": 69999,
+  "oldPrice": 79999,
+  "stock": 27,
+  "description": "Galaxy Watch 7 (40mm) Cream by Samsung. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Super AMOLED display",
+   "BioActive health sensor",
+   "Sleep coaching",
+   "Wear OS with Galaxy AI"
+  ],
+  "image": "/products/2012-1.jpg",
+  "images": [
+   "/products/2012-1.jpg"
+  ]
+ },
+ {
+  "sku": 2013,
+  "name": "Galaxy Watch 7 (44mm) Silver",
+  "brand": "Samsung",
+  "category": "Watches",
+  "price": 79999,
+  "oldPrice": 89999,
+  "stock": 6,
+  "description": "Galaxy Watch 7 (44mm) Silver by Samsung. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Super AMOLED display",
+   "BioActive health sensor",
+   "Sleep coaching",
+   "Wear OS with Galaxy AI"
+  ],
+  "image": "/products/2013-1.jpg",
+  "images": [
+   "/products/2013-1.jpg"
+  ]
+ },
+ {
+  "sku": 2014,
+  "name": "Apple Watch Series 10 (42mm) Jet Black",
+  "brand": "Apple",
+  "category": "Watches",
+  "price": 139999,
+  "oldPrice": null,
+  "stock": 13,
+  "description": "Apple Watch Series 10 (42mm) Jet Black by Apple. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "42mm jet black aluminium",
+   "Always-on OLED display",
+   "ECG and sleep apnea alerts",
+   "Fast charging"
+  ],
+  "image": "/products/2014-1.jpg",
+  "images": [
+   "/products/2014-1.jpg"
+  ]
+ },
+ {
+  "sku": 2015,
+  "name": "Casio G-Shock GA-2100",
+  "brand": "Casio",
+  "category": "Watches",
+  "price": 39999,
+  "oldPrice": 44999,
+  "stock": 20,
+  "description": "Casio G-Shock GA-2100 by Casio. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Carbon core guard",
+   "Shock resistant",
+   "200m water resistant",
+   "Analog-digital display"
+  ],
+  "image": "/products/2015-1.jpg",
+  "images": [
+   "/products/2015-1.jpg"
+  ]
+ },
+ {
+  "sku": 2016,
+  "name": "Casio Edifice Chronograph",
+  "brand": "Casio",
+  "category": "Watches",
+  "price": 34999,
+  "oldPrice": null,
+  "stock": 27,
+  "description": "Casio Edifice Chronograph by Casio. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Stainless steel case and bracelet",
+   "White dial, tachymeter bezel",
+   "Chronograph with date",
+   "100m water resistant"
+  ],
+  "image": "/products/2016-1.jpg",
+  "images": [
+   "/products/2016-1.jpg"
+  ]
+ },
+ {
+  "sku": 2017,
+  "name": "Citizen Eco-Drive Promaster Diver",
+  "brand": "Citizen",
+  "category": "Watches",
+  "price": 79999,
+  "oldPrice": null,
+  "stock": 6,
+  "description": "Citizen Eco-Drive Promaster Diver by Citizen. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Solar powered, no battery change",
+   "ISO diver 200m",
+   "Black dial and bezel",
+   "Super Titanium bracelet"
+  ],
+  "image": "/products/2017-1.jpg",
+  "images": [
+   "/products/2017-1.jpg"
+  ]
+ },
+ {
+  "sku": 2018,
+  "name": "Fossil Grant Chronograph",
+  "brand": "Fossil",
+  "category": "Watches",
+  "price": 49999,
+  "oldPrice": 54999,
+  "stock": 13,
+  "description": "Fossil Grant Chronograph by Fossil. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "44mm rose gold-tone case",
+   "Navy dial with Roman numerals",
+   "Brown leather strap",
+   "Quartz chronograph"
+  ],
+  "image": "/products/2018-1.jpg",
+  "images": [
+   "/products/2018-1.jpg"
+  ]
+ },
+ {
+  "sku": 2019,
+  "name": "Apple Watch Series 10 (46mm) Jet Black",
+  "brand": "Apple",
+  "category": "Watches",
+  "price": 154999,
+  "oldPrice": null,
+  "stock": 20,
+  "description": "Apple Watch Series 10 (46mm) Jet Black by Apple. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Thinnest Apple Watch yet",
+   "Always-on OLED display",
+   "ECG and sleep apnea alerts",
+   "Fast charging"
+  ],
+  "image": "/products/2019-1.jpg",
+  "images": [
+   "/products/2019-1.jpg"
+  ]
+ },
+ {
+  "sku": 2020,
+  "name": "Galaxy Watch 7 (44mm) Silver Sport Band",
+  "brand": "Samsung",
+  "category": "Watches",
+  "price": 82999,
+  "oldPrice": 92999,
+  "stock": 27,
+  "description": "Galaxy Watch 7 (44mm) Silver Sport Band by Samsung. Authentic watch with box, papers and warranty card.",
+  "specs": [
+   "Super AMOLED display",
+   "BioActive health sensor",
+   "Sleep coaching",
+   "Wear OS with Galaxy AI"
+  ],
+  "image": "/products/2020-1.jpg",
+  "images": [
+   "/products/2020-1.jpg",
+   "/products/2020-2.jpg"
+  ]
+ },
+ {
+  "sku": 3001,
+  "name": "AirPods Pro 2 (USB-C)",
+  "brand": "Apple",
+  "category": "Audio",
+  "price": 74999,
+  "oldPrice": null,
+  "stock": 9,
+  "description": "AirPods Pro 2 (USB-C) by Apple. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Active noise cancellation",
+   "Adaptive audio",
+   "Up to 30 hours with case",
+   "MagSafe charging case"
+  ],
+  "image": "/products/3001-1.jpg",
+  "images": [
+   "/products/3001-1.jpg"
+  ]
+ },
+ {
+  "sku": 3002,
+  "name": "AirPods 4",
+  "brand": "Apple",
+  "category": "Audio",
+  "price": 49999,
+  "oldPrice": null,
+  "stock": 16,
+  "description": "AirPods 4 by Apple. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Open-ear design",
+   "Personalized spatial audio",
+   "USB-C charging case",
+   "Up to 30 hours"
+  ],
+  "image": "/products/3002-1.jpg",
+  "images": [
+   "/products/3002-1.jpg"
+  ]
+ },
+ {
+  "sku": 3003,
+  "name": "Galaxy Buds3 Pro",
+  "brand": "Samsung",
+  "category": "Audio",
+  "price": 69999,
+  "oldPrice": null,
+  "stock": 23,
+  "description": "Galaxy Buds3 Pro by Samsung. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Intelligent ANC",
+   "Blade light design",
+   "24-bit Hi-Fi sound",
+   "IP57"
+  ],
+  "image": "/products/3003-1.jpg",
+  "images": [
+   "/products/3003-1.jpg"
+  ]
+ },
+ {
+  "sku": 3004,
+  "name": "Galaxy Buds FE",
+  "brand": "Samsung",
+  "category": "Audio",
+  "price": 17999,
+  "oldPrice": 19999,
+  "stock": 30,
+  "description": "Galaxy Buds FE by Samsung. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Active noise cancellation",
+   "Up to 21 hours with case",
+   "Wing-tip secure fit",
+   "IPX2"
+  ],
+  "image": "/products/3004.svg",
+  "images": [
+   "/products/3004.svg"
+  ]
+ },
+ {
+  "sku": 3005,
+  "name": "Sony WH-1000XM5",
+  "brand": "Sony",
+  "category": "Audio",
+  "price": 109999,
+  "oldPrice": 119999,
+  "stock": 9,
+  "description": "Sony WH-1000XM5 by Sony. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Industry-leading noise cancelling",
+   "30-hour battery",
+   "Multipoint connection",
+   "Speak-to-chat"
+  ],
+  "image": "/products/3005.svg",
+  "images": [
+   "/products/3005.svg"
+  ]
+ },
+ {
+  "sku": 3006,
+  "name": "Sony WF-C700N",
+  "brand": "Sony",
+  "category": "Audio",
+  "price": 29999,
+  "oldPrice": null,
+  "stock": 16,
+  "description": "Sony WF-C700N by Sony. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Noise cancelling",
+   "Compact and light",
+   "IPX4",
+   "Up to 20 hours"
+  ],
+  "image": "/products/3006-1.jpg",
+  "images": [
+   "/products/3006-1.jpg"
+  ]
+ },
+ {
+  "sku": 3007,
+  "name": "JBL Tune 770NC (Blue)",
+  "brand": "JBL",
+  "category": "Audio",
+  "price": 24999,
+  "oldPrice": null,
+  "stock": 23,
+  "description": "JBL Tune 770NC (Blue) by JBL. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Adaptive noise cancelling",
+   "70-hour battery",
+   "JBL Pure Bass",
+   "Foldable"
+  ],
+  "image": "/products/3007-1.jpg",
+  "images": [
+   "/products/3007-1.jpg"
+  ]
+ },
+ {
+  "sku": 3008,
+  "name": "JBL Wave Beam (White)",
+  "brand": "JBL",
+  "category": "Audio",
+  "price": 11999,
+  "oldPrice": 13999,
+  "stock": 30,
+  "description": "JBL Wave Beam (White) by JBL. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Deep bass",
+   "32 hours playtime",
+   "IP54",
+   "Hands-free calls"
+  ],
+  "image": "/products/3008-1.jpg",
+  "images": [
+   "/products/3008-1.jpg"
+  ]
+ },
+ {
+  "sku": 3009,
+  "name": "Soundcore Space One (Sky Blue)",
+  "brand": "Anker",
+  "category": "Audio",
+  "price": 22999,
+  "oldPrice": null,
+  "stock": 9,
+  "description": "Soundcore Space One (Sky Blue) by Anker. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Adaptive ANC 2x stronger",
+   "40-hour playtime",
+   "LDAC Hi-Res",
+   "Comfort fit"
+  ],
+  "image": "/products/3009-1.jpg",
+  "images": [
+   "/products/3009-1.jpg"
+  ]
+ },
+ {
+  "sku": 3010,
+  "name": "Soundcore Q30",
+  "brand": "Anker",
+  "category": "Audio",
+  "price": 19999,
+  "oldPrice": null,
+  "stock": 16,
+  "description": "Soundcore Q30 by Anker. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Hybrid ANC",
+   "40 hours playtime",
+   "Fast charging",
+   "Foldable"
+  ],
+  "image": "/products/3010.svg",
+  "images": [
+   "/products/3010.svg"
+  ]
+ },
+ {
+  "sku": 3011,
+  "name": "Audionic Airbud 550 RGB",
+  "brand": "Audionic",
+  "category": "Audio",
+  "price": 4999,
+  "oldPrice": 6499,
+  "stock": 23,
+  "description": "Audionic Airbud 550 RGB by Audionic. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Bluetooth 5.3",
+   "RGB light case",
+   "Up to 24 hours with case",
+   "Touch controls"
+  ],
+  "image": "/products/3011-1.jpg",
+  "images": [
+   "/products/3011-1.jpg"
+  ]
+ },
+ {
+  "sku": 3012,
+  "name": "Audionic Touch Screen Earbuds",
+  "brand": "Audionic",
+  "category": "Audio",
+  "price": 8999,
+  "oldPrice": null,
+  "stock": 30,
+  "description": "Audionic Touch Screen Earbuds by Audionic. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Smart touch display on case",
+   "ENC call noise reduction",
+   "Low-latency game mode",
+   "Type-C fast charging"
+  ],
+  "image": "/products/3012-1.jpg",
+  "images": [
+   "/products/3012-1.jpg"
+  ]
+ },
+ {
+  "sku": 3013,
+  "name": "JBL Tune 770NC (Black)",
+  "brand": "JBL",
+  "category": "Audio",
+  "price": 24999,
+  "oldPrice": null,
+  "stock": 9,
+  "description": "JBL Tune 770NC (Black) by JBL. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Adaptive noise cancelling",
+   "70-hour battery",
+   "JBL Pure Bass",
+   "Foldable"
+  ],
+  "image": "/products/3013-1.jpg",
+  "images": [
+   "/products/3013-1.jpg"
+  ]
+ },
+ {
+  "sku": 3014,
+  "name": "HyperX Cloud II (White/Pink)",
+  "brand": "HyperX",
+  "category": "Audio",
+  "price": 24999,
+  "oldPrice": null,
+  "stock": 16,
+  "description": "HyperX Cloud II (White/Pink) by HyperX. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "7.1 surround sound",
+   "53mm drivers",
+   "Detachable mic",
+   "Aluminium frame"
+  ],
+  "image": "/products/3014-1.jpg",
+  "images": [
+   "/products/3014-1.jpg"
+  ]
+ },
+ {
+  "sku": 3015,
+  "name": "Audionic Bluetooth Neckband (White)",
+  "brand": "Audionic",
+  "category": "Audio",
+  "price": 2499,
+  "oldPrice": null,
+  "stock": 23,
+  "description": "Audionic Bluetooth Neckband (White) by Audionic. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Bluetooth 5.0",
+   "20 hours playtime",
+   "Magnetic earbuds",
+   "Vibration alerts"
+  ],
+  "image": "/products/3015-1.jpg",
+  "images": [
+   "/products/3015-1.jpg"
+  ]
+ },
+ {
+  "sku": 3016,
+  "name": "OnePlus Bullets Z2",
+  "brand": "OnePlus",
+  "category": "Audio",
+  "price": 6999,
+  "oldPrice": null,
+  "stock": 30,
+  "description": "OnePlus Bullets Z2 by OnePlus. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "12.4mm bass drivers",
+   "30 hours playtime",
+   "10-min charge for 20 hours",
+   "IP55"
+  ],
+  "image": "/products/3016.svg",
+  "images": [
+   "/products/3016.svg"
+  ]
+ },
+ {
+  "sku": 3017,
+  "name": "Wired Hands-free with Mic",
+  "brand": "Faster",
+  "category": "Audio",
+  "price": 799,
+  "oldPrice": null,
+  "stock": 9,
+  "description": "Wired Hands-free with Mic by Faster. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "3.5mm jack",
+   "In-line mic and button",
+   "1.2m tangle-free cable"
+  ],
+  "image": "/products/3017.svg",
+  "images": [
+   "/products/3017.svg"
+  ]
+ },
+ {
+  "sku": 3018,
+  "name": "Type-C Wired Earphones",
+  "brand": "Baseus",
+  "category": "Audio",
+  "price": 1499,
+  "oldPrice": null,
+  "stock": 16,
+  "description": "Type-C Wired Earphones by Baseus. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "USB-C connector",
+   "In-line mic and volume",
+   "1.2m cable"
+  ],
+  "image": "/products/3018.svg",
+  "images": [
+   "/products/3018.svg"
+  ]
+ },
+ {
+  "sku": 3019,
+  "name": "Transparent Case Earbuds (Green)",
+  "brand": "Generic",
+  "category": "Audio",
+  "price": 2499,
+  "oldPrice": 2999,
+  "stock": 23,
+  "description": "Transparent Case Earbuds (Green) by Generic. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Crystal-clear case with digital battery display",
+   "Bluetooth 5.3",
+   "Touch controls",
+   "Up to 20 hours"
+  ],
+  "image": "/products/3019-1.jpg",
+  "images": [
+   "/products/3019-1.jpg"
+  ]
+ },
+ {
+  "sku": 3020,
+  "name": "Intouch INT-11 Wireless Earbuds",
+  "brand": "Intouch",
+  "category": "Audio",
+  "price": 3499,
+  "oldPrice": 4499,
+  "stock": 30,
+  "description": "Intouch INT-11 Wireless Earbuds by Intouch. Clear sound and comfortable fit for music, calls and gaming.",
+  "specs": [
+   "Up to 300 hours standby",
+   "HiFi audio, superior bass",
+   "Bluetooth 5.4",
+   "Low-latency gaming mode"
+  ],
+  "image": "/products/3020-1.jpg",
+  "images": [
+   "/products/3020-1.jpg"
+  ]
+ },
+ {
+  "sku": 4001,
+  "name": "JBL Flip 6 (Grey)",
+  "brand": "JBL",
+  "category": "Sound Systems",
+  "price": 34999,
+  "oldPrice": 37999,
+  "stock": 12,
+  "description": "JBL Flip 6 (Grey) by JBL. Powerful sound for home, parties and content.",
+  "specs": [
+   "Bold JBL Pro sound",
+   "IP67 waterproof",
+   "12 hours playtime",
+   "PartyBoost"
+  ],
+  "image": "/products/4001-1.jpg",
+  "images": [
+   "/products/4001-1.jpg"
+  ]
+ },
+ {
+  "sku": 4002,
+  "name": "JBL Charge 5 Wi-Fi (Black)",
+  "brand": "JBL",
+  "category": "Sound Systems",
+  "price": 54999,
+  "oldPrice": null,
+  "stock": 19,
+  "description": "JBL Charge 5 Wi-Fi (Black) by JBL. Powerful sound for home, parties and content.",
+  "specs": [
+   "Wi-Fi and Bluetooth streaming",
+   "20 hours playtime",
+   "Built-in power bank",
+   "IP67"
+  ],
+  "image": "/products/4002-1.jpg",
+  "images": [
+   "/products/4002-1.jpg"
+  ]
+ },
+ {
+  "sku": 4003,
+  "name": "JBL Go 4 (Black)",
+  "brand": "JBL",
+  "category": "Sound Systems",
+  "price": 12999,
+  "oldPrice": null,
+  "stock": 26,
+  "description": "JBL Go 4 (Black) by JBL. Powerful sound for home, parties and content.",
+  "specs": [
+   "Pocket size",
+   "7 hours playtime",
+   "IP67",
+   "Auracast multi-speaker"
+  ],
+  "image": "/products/4003-1.jpg",
+  "images": [
+   "/products/4003-1.jpg"
+  ]
+ },
+ {
+  "sku": 4004,
+  "name": "JBL PartyBox 110",
+  "brand": "JBL",
+  "category": "Sound Systems",
+  "price": 129999,
+  "oldPrice": null,
+  "stock": 5,
+  "description": "JBL PartyBox 110 by JBL. Powerful sound for home, parties and content.",
+  "specs": [
+   "160W output",
+   "Light show",
+   "Mic and guitar inputs",
+   "12 hours playtime"
+  ],
+  "image": "/products/4004-1.jpg",
+  "images": [
+   "/products/4004-1.jpg"
+  ]
+ },
+ {
+  "sku": 4005,
+  "name": "Sony SRS-XB100",
+  "brand": "Sony",
+  "category": "Sound Systems",
+  "price": 15999,
+  "oldPrice": null,
+  "stock": 12,
+  "description": "Sony SRS-XB100 by Sony. Powerful sound for home, parties and content.",
+  "specs": [
+   "Compact and loud",
+   "16 hours playtime",
+   "IP67",
+   "Strap included"
+  ],
+  "image": "/products/4005-1.jpg",
+  "images": [
+   "/products/4005-1.jpg"
+  ]
+ },
+ {
+  "sku": 4006,
+  "name": "Soundcore Motion 300",
+  "brand": "Anker",
+  "category": "Sound Systems",
+  "price": 27999,
+  "oldPrice": null,
+  "stock": 19,
+  "description": "Soundcore Motion 300 by Anker. Powerful sound for home, parties and content.",
+  "specs": [
+   "30W Hi-Res sound",
+   "BassUp",
+   "13 hours playtime",
+   "IPX7"
+  ],
+  "image": "/products/4006-1.jpg",
+  "images": [
+   "/products/4006-1.jpg"
+  ]
+ },
+ {
+  "sku": 4007,
+  "name": "JBL Flip 6 (Blue)",
+  "brand": "JBL",
+  "category": "Sound Systems",
+  "price": 34999,
+  "oldPrice": 37999,
+  "stock": 26,
+  "description": "JBL Flip 6 (Blue) by JBL. Powerful sound for home, parties and content.",
+  "specs": [
+   "Bold JBL Pro sound",
+   "IP67 waterproof",
+   "12 hours playtime",
+   "Also in red, black and purple"
+  ],
+  "image": "/products/4007-1.jpg",
+  "images": [
+   "/products/4007-1.jpg"
+  ]
+ },
+ {
+  "sku": 4008,
+  "name": "Audionic Max 12 Party Speaker",
+  "brand": "Audionic",
+  "category": "Sound Systems",
+  "price": 29999,
+  "oldPrice": 34999,
+  "stock": 5,
+  "description": "Audionic Max 12 Party Speaker by Audionic. Powerful sound for home, parties and content.",
+  "specs": [
+   "80W output",
+   "RGB party lights",
+   "Karaoke mic input",
+   "Trolley wheels"
+  ],
+  "image": "/products/4008.svg",
+  "images": [
+   "/products/4008.svg"
+  ]
+ },
+ {
+  "sku": 4009,
+  "name": "Audionic Solo X50 Party Speaker",
+  "brand": "Audionic",
+  "category": "Sound Systems",
+  "price": 14999,
+  "oldPrice": 16999,
+  "stock": 12,
+  "description": "Audionic Solo X50 Party Speaker by Audionic. Powerful sound for home, parties and content.",
+  "specs": [
+   "Dual RGB light rings",
+   "Wired HD karaoke mic included",
+   "Rechargeable battery",
+   "Mobile docking, USB and TF"
+  ],
+  "image": "/products/4009-1.jpg",
+  "images": [
+   "/products/4009-1.jpg"
+  ]
+ },
+ {
+  "sku": 4010,
+  "name": "Tronsmart Bang SE",
+  "brand": "Tronsmart",
+  "category": "Sound Systems",
+  "price": 19999,
+  "oldPrice": null,
+  "stock": 19,
+  "description": "Tronsmart Bang SE by Tronsmart. Powerful sound for home, parties and content.",
+  "specs": [
+   "40W output",
+   "Light show",
+   "24 hours playtime",
+   "IPX6"
+  ],
+  "image": "/products/4010.svg",
+  "images": [
+   "/products/4010.svg"
+  ]
+ },
+ {
+  "sku": 4011,
+  "name": "Xiaomi Soundbar 2.1",
+  "brand": "Xiaomi",
+  "category": "Sound Systems",
+  "price": 39999,
+  "oldPrice": null,
+  "stock": 26,
+  "description": "Xiaomi Soundbar 2.1 by Xiaomi. Powerful sound for home, parties and content.",
+  "specs": [
+   "2.1 channel, 120W",
+   "Wireless subwoofer",
+   "HDMI ARC, optical, Bluetooth"
+  ],
+  "image": "/products/4011.svg",
+  "images": [
+   "/products/4011.svg"
+  ]
+ },
+ {
+  "sku": 4012,
+  "name": "Samsung HW-C450 Soundbar",
+  "brand": "Samsung",
+  "category": "Sound Systems",
+  "price": 64999,
+  "oldPrice": 69999,
+  "stock": 5,
+  "description": "Samsung HW-C450 Soundbar by Samsung. Powerful sound for home, parties and content.",
+  "specs": [
+   "2.1 channel, 300W",
+   "Wireless subwoofer",
+   "Dolby Digital",
+   "Bass boost"
+  ],
+  "image": "/products/4012-1.jpg",
+  "images": [
+   "/products/4012-1.jpg"
+  ]
+ },
+ {
+  "sku": 4013,
+  "name": "Sony MHC-M20D Hi-Fi System",
+  "brand": "Sony",
+  "category": "Sound Systems",
+  "price": 89999,
+  "oldPrice": null,
+  "stock": 12,
+  "description": "Sony MHC-M20D Hi-Fi System by Sony. Powerful sound for home, parties and content.",
+  "specs": [
+   "Powerful party sound",
+   "DVD, USB and Bluetooth",
+   "Blue speaker lights",
+   "Karaoke mic input"
+  ],
+  "image": "/products/4013-1.jpg",
+  "images": [
+   "/products/4013-1.jpg"
+  ]
+ },
+ {
+  "sku": 4014,
+  "name": "Faster 2.1 RGB Speaker System",
+  "brand": "Faster",
+  "category": "Sound Systems",
+  "price": 12999,
+  "oldPrice": 14999,
+  "stock": 19,
+  "description": "Faster 2.1 RGB Speaker System by Faster. Powerful sound for home, parties and content.",
+  "specs": [
+   "2.1 channel with subwoofer",
+   "RGB light bars",
+   "LED display, Bluetooth, USB, FM",
+   "Remote control"
+  ],
+  "image": "/products/4014-1.jpg",
+  "images": [
+   "/products/4014-1.jpg"
+  ]
+ },
+ {
+  "sku": 4015,
+  "name": "Edifier R1280DB Bookshelf Speakers",
+  "brand": "Edifier",
+  "category": "Sound Systems",
+  "price": 39999,
+  "oldPrice": null,
+  "stock": 26,
+  "description": "Edifier R1280DB Bookshelf Speakers by Edifier. Powerful sound for home, parties and content.",
+  "specs": [
+   "42W RMS",
+   "Bluetooth and optical input",
+   "Wooden finish",
+   "Remote control"
+  ],
+  "image": "/products/4015.svg",
+  "images": [
+   "/products/4015.svg"
+  ]
+ },
+ {
+  "sku": 4016,
+  "name": "Edifier R1080BT (White)",
+  "brand": "Edifier",
+  "category": "Sound Systems",
+  "price": 24999,
+  "oldPrice": null,
+  "stock": 5,
+  "description": "Edifier R1080BT (White) by Edifier. Powerful sound for home, parties and content.",
+  "specs": [
+   "24W RMS",
+   "Bluetooth 5.0",
+   "Yellow woofers, white finish",
+   "Dual RCA inputs"
+  ],
+  "image": "/products/4016-1.jpg",
+  "images": [
+   "/products/4016-1.jpg"
+  ]
+ },
+ {
+  "sku": 4017,
+  "name": "Marshall Emberton II",
+  "brand": "Marshall",
+  "category": "Sound Systems",
+  "price": 54999,
+  "oldPrice": null,
+  "stock": 12,
+  "description": "Marshall Emberton II by Marshall. Powerful sound for home, parties and content.",
+  "specs": [
+   "Signature Marshall sound",
+   "30+ hours playtime",
+   "IP67",
+   "Stack mode"
+  ],
+  "image": "/products/4017-1.jpg",
+  "images": [
+   "/products/4017-1.jpg"
+  ]
+ },
+ {
+  "sku": 4018,
+  "name": "Harman Kardon Onyx Studio 8",
+  "brand": "Harman Kardon",
+  "category": "Sound Systems",
+  "price": 79999,
+  "oldPrice": null,
+  "stock": 19,
+  "description": "Harman Kardon Onyx Studio 8 by Harman Kardon. Powerful sound for home, parties and content.",
+  "specs": [
+   "Premium design",
+   "8 hours playtime",
+   "Built-in mic",
+   "Stereo pairing"
+  ],
+  "image": "/products/4018-1.jpg",
+  "images": [
+   "/products/4018-1.jpg"
+  ]
+ },
+ {
+  "sku": 4019,
+  "name": "Boya BY-PM300 USB Microphone",
+  "brand": "Boya",
+  "category": "Sound Systems",
+  "price": 8999,
+  "oldPrice": null,
+  "stock": 26,
+  "description": "Boya BY-PM300 USB Microphone by Boya. Powerful sound for home, parties and content.",
+  "specs": [
+   "USB plug-and-play",
+   "Cardioid pickup",
+   "Headphone monitoring",
+   "Desk stand included"
+  ],
+  "image": "/products/4019-1.jpg",
+  "images": [
+   "/products/4019-1.jpg"
+  ]
+ },
+ {
+  "sku": 4020,
+  "name": "Fifine K669 USB Microphone",
+  "brand": "Fifine",
+  "category": "Sound Systems",
+  "price": 10999,
+  "oldPrice": null,
+  "stock": 5,
+  "description": "Fifine K669 USB Microphone by Fifine. Powerful sound for home, parties and content.",
+  "specs": [
+   "Metal body",
+   "Volume knob",
+   "Plug and play",
+   "Ideal for streaming"
+  ],
+  "image": "/products/4020-1.jpg",
+  "images": [
+   "/products/4020-1.jpg"
+  ]
+ },
+ {
+  "sku": 5001,
+  "name": "Apple 20W USB-C Power Adapter",
+  "brand": "Apple",
+  "category": "Charging",
+  "price": 7999,
+  "oldPrice": null,
+  "stock": 15,
+  "description": "Apple 20W USB-C Power Adapter by Apple. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "20W fast charging",
+   "USB-C port",
+   "Compact design"
+  ],
+  "image": "/products/5001.svg",
+  "images": [
+   "/products/5001.svg"
+  ]
+ },
+ {
+  "sku": 5002,
+  "name": "Samsung 25W Super Fast Charger",
+  "brand": "Samsung",
+  "category": "Charging",
+  "price": 3499,
+  "oldPrice": null,
+  "stock": 22,
+  "description": "Samsung 25W Super Fast Charger by Samsung. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "25W PD fast charging",
+   "USB-C port",
+   "Type-C cable included"
+  ],
+  "image": "/products/5002-1.jpg",
+  "images": [
+   "/products/5002-1.jpg",
+   "/products/5002-2.jpg"
+  ]
+ },
+ {
+  "sku": 5003,
+  "name": "Samsung 45W PD Adapter with Cable",
+  "brand": "Samsung",
+  "category": "Charging",
+  "price": 8999,
+  "oldPrice": 9999,
+  "stock": 29,
+  "description": "Samsung 45W PD Adapter with Cable by Samsung. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "45W Super Fast Charging 2.0",
+   "USB-C PD",
+   "1.8m USB-C cable included",
+   "Original Samsung"
+  ],
+  "image": "/products/5003-1.jpg",
+  "images": [
+   "/products/5003-1.jpg"
+  ]
+ },
+ {
+  "sku": 5004,
+  "name": "65W GaN 3-Port Charger (UK Pin)",
+  "brand": "Generic",
+  "category": "Charging",
+  "price": 6499,
+  "oldPrice": 7999,
+  "stock": 8,
+  "description": "65W GaN 3-Port Charger (UK Pin) by Generic. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "65W total output",
+   "2 USB-C PD 65W + 1 USB-A QC 30W",
+   "GaN compact design",
+   "3-pin UK plug"
+  ],
+  "image": "/products/5004-1.jpg",
+  "images": [
+   "/products/5004-1.jpg"
+  ]
+ },
+ {
+  "sku": 5005,
+  "name": "Anker Zolo 30W GaN Charger",
+  "brand": "Anker",
+  "category": "Charging",
+  "price": 4499,
+  "oldPrice": null,
+  "stock": 15,
+  "description": "Anker Zolo 30W GaN Charger by Anker. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "30W USB-C PD",
+   "Ice-cooled GaN design",
+   "Slim and compact",
+   "Made for iPhone and iPad"
+  ],
+  "image": "/products/5005-1.jpg",
+  "images": [
+   "/products/5005-1.jpg"
+  ]
+ },
+ {
+  "sku": 5006,
+  "name": "Baseus 100W GaN Charger",
+  "brand": "Baseus",
+  "category": "Charging",
+  "price": 12999,
+  "oldPrice": null,
+  "stock": 22,
+  "description": "Baseus 100W GaN Charger by Baseus. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "100W total output",
+   "2 USB-C + 1 USB-A",
+   "Foldable plug",
+   "Charges a laptop and phone together"
+  ],
+  "image": "/products/5006-1.jpg",
+  "images": [
+   "/products/5006-1.jpg"
+  ]
+ },
+ {
+  "sku": 5007,
+  "name": "Xiaomi 67W Charger",
+  "brand": "Xiaomi",
+  "category": "Charging",
+  "price": 4999,
+  "oldPrice": null,
+  "stock": 29,
+  "description": "Xiaomi 67W Charger by Xiaomi. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "67W HyperCharge",
+   "USB-A",
+   "Cable included"
+  ],
+  "image": "/products/5007-1.jpg",
+  "images": [
+   "/products/5007-1.jpg"
+  ]
+ },
+ {
+  "sku": 5008,
+  "name": "Anker Zolo 20000mAh Power Bank (Built-in Cable)",
+  "brand": "Anker",
+  "category": "Charging",
+  "price": 7999,
+  "oldPrice": 8999,
+  "stock": 8,
+  "description": "Anker Zolo 20000mAh Power Bank (Built-in Cable) by Anker. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "20000mAh capacity",
+   "Built-in USB-C cable",
+   "30W fast charging",
+   "Digital battery display"
+  ],
+  "image": "/products/5008-1.jpg",
+  "images": [
+   "/products/5008-1.jpg"
+  ]
+ },
+ {
+  "sku": 5009,
+  "name": "Anker Slim 10000mAh Power Bank",
+  "brand": "Anker",
+  "category": "Charging",
+  "price": 4999,
+  "oldPrice": null,
+  "stock": 15,
+  "description": "Anker Slim 10000mAh Power Bank by Anker. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "10000mAh",
+   "Slim aluminium-look design",
+   "2 USB-C + 1 USB-A",
+   "Fast charging"
+  ],
+  "image": "/products/5009-1.jpg",
+  "images": [
+   "/products/5009-1.jpg"
+  ]
+ },
+ {
+  "sku": 5010,
+  "name": "Xiaomi 20000mAh Power Bank",
+  "brand": "Xiaomi",
+  "category": "Charging",
+  "price": 5999,
+  "oldPrice": null,
+  "stock": 22,
+  "description": "Xiaomi 20000mAh Power Bank by Xiaomi. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "20000mAh",
+   "18W fast charging",
+   "Dual USB outputs"
+  ],
+  "image": "/products/5010.svg",
+  "images": [
+   "/products/5010.svg"
+  ]
+ },
+ {
+  "sku": 5011,
+  "name": "Anker Prime 20000mAh Power Bank (200W)",
+  "brand": "Anker",
+  "category": "Charging",
+  "price": 27999,
+  "oldPrice": 29999,
+  "stock": 29,
+  "description": "Anker Prime 20000mAh Power Bank (200W) by Anker. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "200W total output",
+   "Smart colour display",
+   "Charges a laptop and phone together",
+   "2 USB-C + 1 USB-A"
+  ],
+  "image": "/products/5011-1.jpg",
+  "images": [
+   "/products/5011-1.jpg"
+  ]
+ },
+ {
+  "sku": 5012,
+  "name": "Apple MagSafe Battery Pack",
+  "brand": "Apple",
+  "category": "Charging",
+  "price": 29999,
+  "oldPrice": null,
+  "stock": 8,
+  "description": "Apple MagSafe Battery Pack by Apple. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "Snaps magnetically to iPhone",
+   "Wireless charging on the go",
+   "Charges with USB-C or Lightning",
+   "Compact and light"
+  ],
+  "image": "/products/5012-1.jpg",
+  "images": [
+   "/products/5012-1.jpg"
+  ]
+ },
+ {
+  "sku": 5013,
+  "name": "Baseus 3-in-1 Magnetic Charging Stand with Fan",
+  "brand": "Baseus",
+  "category": "Charging",
+  "price": 14999,
+  "oldPrice": 16999,
+  "stock": 15,
+  "description": "Baseus 3-in-1 Magnetic Charging Stand with Fan by Baseus. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "Charges iPhone, Apple Watch and AirPods",
+   "Magnetic stand with cooling fan",
+   "15W fast wireless",
+   "Adapter and cable included"
+  ],
+  "image": "/products/5013-1.jpg",
+  "images": [
+   "/products/5013-1.jpg"
+  ]
+ },
+ {
+  "sku": 5014,
+  "name": "3-in-1 Wireless Charging Stand for Galaxy",
+  "brand": "Generic",
+  "category": "Charging",
+  "price": 12999,
+  "oldPrice": null,
+  "stock": 22,
+  "description": "3-in-1 Wireless Charging Stand for Galaxy by Generic. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "Charges Galaxy phone, Buds and Watch",
+   "Foldable aluminium stand",
+   "Fast wireless charging",
+   "Night-friendly LED"
+  ],
+  "image": "/products/5014-1.jpg",
+  "images": [
+   "/products/5014-1.jpg"
+  ]
+ },
+ {
+  "sku": 5015,
+  "name": "Anker 3-in-1 Charging Station",
+  "brand": "Anker",
+  "category": "Charging",
+  "price": 17999,
+  "oldPrice": 19999,
+  "stock": 29,
+  "description": "Anker 3-in-1 Charging Station by Anker. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "Phone, watch and earbuds together",
+   "Foldable",
+   "Adapter included"
+  ],
+  "image": "/products/5015.svg",
+  "images": [
+   "/products/5015.svg"
+  ]
+ },
+ {
+  "sku": 5016,
+  "name": "Anker Prime USB-C Braided Cable",
+  "brand": "Anker",
+  "category": "Charging",
+  "price": 2999,
+  "oldPrice": null,
+  "stock": 8,
+  "description": "Anker Prime USB-C Braided Cable by Anker. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "240W fast charging",
+   "Double-braided nylon",
+   "Aluminium connectors",
+   "USB-C to USB-C"
+  ],
+  "image": "/products/5016-1.jpg",
+  "images": [
+   "/products/5016-1.jpg"
+  ]
+ },
+ {
+  "sku": 5017,
+  "name": "Apple USB-C Woven Cable 1m",
+  "brand": "Apple",
+  "category": "Charging",
+  "price": 4999,
+  "oldPrice": null,
+  "stock": 15,
+  "description": "Apple USB-C Woven Cable 1m by Apple. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "60W charging",
+   "Woven design",
+   "USB-C both ends"
+  ],
+  "image": "/products/5017-1.jpg",
+  "images": [
+   "/products/5017-1.jpg"
+  ]
+ },
+ {
+  "sku": 5018,
+  "name": "Baseus Lightning Cable 1m",
+  "brand": "Baseus",
+  "category": "Charging",
+  "price": 999,
+  "oldPrice": null,
+  "stock": 22,
+  "description": "Baseus Lightning Cable 1m by Baseus. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "2.4A fast charging",
+   "Data sync",
+   "Tangle-free"
+  ],
+  "image": "/products/5018.svg",
+  "images": [
+   "/products/5018.svg"
+  ]
+ },
+ {
+  "sku": 5019,
+  "name": "Baseus 24W Dual USB Car Charger",
+  "brand": "Baseus",
+  "category": "Charging",
+  "price": 1999,
+  "oldPrice": null,
+  "stock": 29,
+  "description": "Baseus 24W Dual USB Car Charger by Baseus. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "24W total output",
+   "Digital voltage display",
+   "Metal body",
+   "12V–24V cars"
+  ],
+  "image": "/products/5019-1.jpg",
+  "images": [
+   "/products/5019-1.jpg"
+  ]
+ },
+ {
+  "sku": 5020,
+  "name": "Ugreen 6-Port Charging Hub",
+  "brand": "Ugreen",
+  "category": "Charging",
+  "price": 11999,
+  "oldPrice": null,
+  "stock": 8,
+  "description": "Ugreen 6-Port Charging Hub by Ugreen. Safe, fast charging for phones, laptops and earbuds.",
+  "specs": [
+   "6 ports, 100W",
+   "Charges a whole desk",
+   "Smart power sharing"
+  ],
+  "image": "/products/5020.svg",
+  "images": [
+   "/products/5020.svg"
+  ]
+ },
+ {
+  "sku": 6001,
+  "name": "Mobile Video Stand with Ring Light",
+  "brand": "Generic",
+  "category": "Content Creation",
+  "price": 3999,
+  "oldPrice": null,
+  "stock": 18,
+  "description": "Mobile Video Stand with Ring Light by Generic. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Height up to 2.1m",
+   "10\" ring light, 3 colour modes",
+   "360° phone holder",
+   "Bluetooth remote"
+  ],
+  "image": "/products/6001-1.jpg",
+  "images": [
+   "/products/6001-1.jpg"
+  ]
+ },
+ {
+  "sku": 6002,
+  "name": "18-inch Ring Light Kit",
+  "brand": "Generic",
+  "category": "Content Creation",
+  "price": 8999,
+  "oldPrice": 9999,
+  "stock": 25,
+  "description": "18-inch Ring Light Kit by Generic. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "18\" dimmable LED ring light",
+   "3 colour modes",
+   "Tall light stand",
+   "3 phone holders included"
+  ],
+  "image": "/products/6002-1.jpg",
+  "images": [
+   "/products/6002-1.jpg"
+  ]
+ },
+ {
+  "sku": 6003,
+  "name": "DJI Osmo Mobile 6",
+  "brand": "DJI",
+  "category": "Content Creation",
+  "price": 32999,
+  "oldPrice": null,
+  "stock": 4,
+  "description": "DJI Osmo Mobile 6 by DJI. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "3-axis stabilisation",
+   "Built-in extension rod",
+   "ActiveTrack 6.0"
+  ],
+  "image": "/products/6003-1.jpg",
+  "images": [
+   "/products/6003-1.jpg"
+  ]
+ },
+ {
+  "sku": 6004,
+  "name": "DJI Osmo Mobile SE",
+  "brand": "DJI",
+  "category": "Content Creation",
+  "price": 22999,
+  "oldPrice": 24999,
+  "stock": 11,
+  "description": "DJI Osmo Mobile SE by DJI. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "3-axis stabilisation",
+   "Magnetic clamp",
+   "Foldable"
+  ],
+  "image": "/products/6004.svg",
+  "images": [
+   "/products/6004.svg"
+  ]
+ },
+ {
+  "sku": 6005,
+  "name": "Zhiyun Smooth 5S",
+  "brand": "Zhiyun",
+  "category": "Content Creation",
+  "price": 34999,
+  "oldPrice": null,
+  "stock": 18,
+  "description": "Zhiyun Smooth 5S by Zhiyun. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "3-axis gimbal",
+   "Built-in fill light",
+   "Smart follow"
+  ],
+  "image": "/products/6005-1.jpg",
+  "images": [
+   "/products/6005-1.jpg"
+  ]
+ },
+ {
+  "sku": 6006,
+  "name": "DJI Osmo Pocket 3",
+  "brand": "DJI",
+  "category": "Content Creation",
+  "price": 149999,
+  "oldPrice": null,
+  "stock": 25,
+  "description": "DJI Osmo Pocket 3 by DJI. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "1-inch CMOS sensor",
+   "4K/120fps",
+   "2\" rotating screen",
+   "3-axis stabilised"
+  ],
+  "image": "/products/6006-1.jpg",
+  "images": [
+   "/products/6006-1.jpg"
+  ]
+ },
+ {
+  "sku": 6007,
+  "name": "GoPro HERO12 Black",
+  "brand": "GoPro",
+  "category": "Content Creation",
+  "price": 119999,
+  "oldPrice": 129999,
+  "stock": 4,
+  "description": "GoPro HERO12 Black by GoPro. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "5.3K video",
+   "HyperSmooth 6.0",
+   "Waterproof to 10m",
+   "HDR photos"
+  ],
+  "image": "/products/6007-1.jpg",
+  "images": [
+   "/products/6007-1.jpg"
+  ]
+ },
+ {
+  "sku": 6008,
+  "name": "DJI Mic 2 (2 TX + 1 RX)",
+  "brand": "DJI",
+  "category": "Content Creation",
+  "price": 89999,
+  "oldPrice": null,
+  "stock": 11,
+  "description": "DJI Mic 2 (2 TX + 1 RX) by DJI. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "32-bit float recording",
+   "Intelligent noise cancelling",
+   "250m range",
+   "Touchscreen receiver"
+  ],
+  "image": "/products/6008-1.jpg",
+  "images": [
+   "/products/6008-1.jpg"
+  ]
+ },
+ {
+  "sku": 6009,
+  "name": "Boya BY-V20 V2.0 Wireless Mic (USB-C)",
+  "brand": "Boya",
+  "category": "Content Creation",
+  "price": 5999,
+  "oldPrice": 6999,
+  "stock": 18,
+  "description": "Boya BY-V20 V2.0 Wireless Mic (USB-C) by Boya. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "2 transmitters + 1 USB-C receiver",
+   "Up to 100m range",
+   "Noise cancellation",
+   "Carry pouch and cable included"
+  ],
+  "image": "/products/6009-1.jpg",
+  "images": [
+   "/products/6009-1.jpg"
+  ]
+ },
+ {
+  "sku": 6010,
+  "name": "Rode Wireless GO II",
+  "brand": "Rode",
+  "category": "Content Creation",
+  "price": 79999,
+  "oldPrice": null,
+  "stock": 25,
+  "description": "Rode Wireless GO II by Rode. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Dual-channel",
+   "Built-in recording",
+   "200m range",
+   "Universal compatibility"
+  ],
+  "image": "/products/6010-1.jpg",
+  "images": [
+   "/products/6010-1.jpg"
+  ]
+ },
+ {
+  "sku": 6011,
+  "name": "Boya BY-M1 Lavalier Mic",
+  "brand": "Boya",
+  "category": "Content Creation",
+  "price": 1999,
+  "oldPrice": null,
+  "stock": 4,
+  "description": "Boya BY-M1 Lavalier Mic by Boya. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Clip-on omnidirectional",
+   "6m cable",
+   "Works with phones and cameras"
+  ],
+  "image": "/products/6011-1.jpg",
+  "images": [
+   "/products/6011-1.jpg"
+  ]
+ },
+ {
+  "sku": 6012,
+  "name": "Afraz AFZ-3110 Tripod",
+  "brand": "Afraz",
+  "category": "Content Creation",
+  "price": 2499,
+  "oldPrice": null,
+  "stock": 11,
+  "description": "Afraz AFZ-3110 Tripod by Afraz. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Height up to 102cm",
+   "Aluminium legs",
+   "3-way pan head",
+   "Phone holder included"
+  ],
+  "image": "/products/6012-1.jpg",
+  "images": [
+   "/products/6012-1.jpg"
+  ]
+ },
+ {
+  "sku": 6013,
+  "name": "Ulanzi MT-44 Extendable Tripod",
+  "brand": "Ulanzi",
+  "category": "Content Creation",
+  "price": 2999,
+  "oldPrice": null,
+  "stock": 18,
+  "description": "Ulanzi MT-44 Extendable Tripod by Ulanzi. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Extends into a tall stand",
+   "Ball head with phone clamp",
+   "Cold-shoe mount for light or mic",
+   "Pocket size"
+  ],
+  "image": "/products/6013-1.jpg",
+  "images": [
+   "/products/6013-1.jpg"
+  ]
+ },
+ {
+  "sku": 6014,
+  "name": "AY-49 Vlog Making Kit",
+  "brand": "Generic",
+  "category": "Content Creation",
+  "price": 3299,
+  "oldPrice": 4199,
+  "stock": 25,
+  "description": "AY-49 Vlog Making Kit by Generic. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Mini tripod and phone holder",
+   "LED video light",
+   "Shotgun microphone",
+   "Ready for YouTube and TikTok"
+  ],
+  "image": "/products/6014-1.jpg",
+  "images": [
+   "/products/6014-1.jpg"
+  ]
+ },
+ {
+  "sku": 6015,
+  "name": "Ulanzi VL49 RGB Light",
+  "brand": "Ulanzi",
+  "category": "Content Creation",
+  "price": 6499,
+  "oldPrice": 7499,
+  "stock": 4,
+  "description": "Ulanzi VL49 RGB Light by Ulanzi. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Full RGB colours",
+   "Rechargeable battery",
+   "20 light effects"
+  ],
+  "image": "/products/6015-1.jpg",
+  "images": [
+   "/products/6015-1.jpg"
+  ]
+ },
+ {
+  "sku": 6016,
+  "name": "Godox SL60W LED Video Light",
+  "brand": "Godox",
+  "category": "Content Creation",
+  "price": 39999,
+  "oldPrice": null,
+  "stock": 11,
+  "description": "Godox SL60W LED Video Light by Godox. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "60W daylight LED",
+   "Bowens mount",
+   "Silent fan",
+   "Remote control"
+  ],
+  "image": "/products/6016.svg",
+  "images": [
+   "/products/6016.svg"
+  ]
+ },
+ {
+  "sku": 6017,
+  "name": "NiceVeedi Softbox Lighting Kit (2 pcs)",
+  "brand": "NiceVeedi",
+  "category": "Content Creation",
+  "price": 14999,
+  "oldPrice": null,
+  "stock": 18,
+  "description": "NiceVeedi Softbox Lighting Kit (2 pcs) by NiceVeedi. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "2 softboxes with tall stands",
+   "3 colour temperatures",
+   "2 remotes and LED bulbs",
+   "Carry bag included"
+  ],
+  "image": "/products/6017-1.jpg",
+  "images": [
+   "/products/6017-1.jpg"
+  ]
+ },
+ {
+  "sku": 6018,
+  "name": "Green Screen Backdrop 2x3m",
+  "brand": "Generic",
+  "category": "Content Creation",
+  "price": 6999,
+  "oldPrice": null,
+  "stock": 25,
+  "description": "Green Screen Backdrop 2x3m by Generic. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Wrinkle-resistant fabric",
+   "Stand included",
+   "For chroma key videos"
+  ],
+  "image": "/products/6018.svg",
+  "images": [
+   "/products/6018.svg"
+  ]
+ },
+ {
+  "sku": 6019,
+  "name": "Ulanzi Magnetic Phone Holder Tripod",
+  "brand": "Ulanzi",
+  "category": "Content Creation",
+  "price": 2499,
+  "oldPrice": null,
+  "stock": 4,
+  "description": "Ulanzi Magnetic Phone Holder Tripod by Ulanzi. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "MagSafe magnetic ring",
+   "Folds into a mini tripod",
+   "Clip and desk stand modes",
+   "Pocket size"
+  ],
+  "image": "/products/6019-1.jpg",
+  "images": [
+   "/products/6019-1.jpg"
+  ]
+ },
+ {
+  "sku": 6020,
+  "name": "Studio Teleprompter with Monitor",
+  "brand": "Generic",
+  "category": "Content Creation",
+  "price": 249999,
+  "oldPrice": null,
+  "stock": 11,
+  "description": "Studio Teleprompter with Monitor by Generic. Gear to shoot better videos for TikTok, YouTube and classes.",
+  "specs": [
+   "Large beam-splitter glass",
+   "Return monitor for presenters",
+   "LED countdown timer",
+   "For studios and live shows"
+  ],
+  "image": "/products/6020-1.jpg",
+  "images": [
+   "/products/6020-1.jpg"
+  ]
+ },
+ {
+  "sku": 7001,
+  "name": "Cougar Explore Royal Gaming Chair",
+  "brand": "Cougar",
+  "category": "Furniture",
+  "price": 54999,
+  "oldPrice": 59999,
+  "stock": 21,
+  "description": "Cougar Explore Royal Gaming Chair by Cougar. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Breathable PU leather with gold stitching",
+   "Lumbar and neck pillows",
+   "4D armrests",
+   "160° recline"
+  ],
+  "image": "/products/7001-1.jpg",
+  "images": [
+   "/products/7001-1.jpg"
+  ]
+ },
+ {
+  "sku": 7002,
+  "name": "Game Park Racing Simulator Cockpit",
+  "brand": "Game Park",
+  "category": "Furniture",
+  "price": 89999,
+  "oldPrice": 99999,
+  "stock": 28,
+  "description": "Game Park Racing Simulator Cockpit by Game Park. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Adjustable seat and frame",
+   "Mounts for steering wheel, pedals and shifter",
+   "Sturdy steel frame",
+   "Wheel and pedals not included"
+  ],
+  "image": "/products/7002-1.jpg",
+  "images": [
+   "/products/7002-1.jpg"
+  ]
+ },
+ {
+  "sku": 7003,
+  "name": "Ergonomic Mesh Office Chair with Headrest",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 24999,
+  "oldPrice": null,
+  "stock": 7,
+  "description": "Ergonomic Mesh Office Chair with Headrest by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Breathable mesh back",
+   "Adjustable headrest and lumbar support",
+   "Chrome base",
+   "Tilt and height control"
+  ],
+  "image": "/products/7003-1.jpg",
+  "images": [
+   "/products/7003-1.jpg"
+  ]
+ },
+ {
+  "sku": 7004,
+  "name": "Executive Leather Office Chair",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 44999,
+  "oldPrice": null,
+  "stock": 14,
+  "description": "Executive Leather Office Chair by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "High back with padded leather",
+   "Padded armrests",
+   "Chrome base",
+   "Tilt and height control"
+  ],
+  "image": "/products/7004-1.jpg",
+  "images": [
+   "/products/7004-1.jpg"
+  ]
+ },
+ {
+  "sku": 7005,
+  "name": "Wooden Cross-Back Chair with Cushion",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 12999,
+  "oldPrice": null,
+  "stock": 21,
+  "description": "Wooden Cross-Back Chair with Cushion by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Solid wood frame",
+   "Classic cross-back design",
+   "Linen seat cushion",
+   "For dining or study"
+  ],
+  "image": "/products/7005-1.jpg",
+  "images": [
+   "/products/7005-1.jpg"
+  ]
+ },
+ {
+  "sku": 7006,
+  "name": "Royal Carved Wooden King Bed",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 189999,
+  "oldPrice": 209999,
+  "stock": 28,
+  "description": "Royal Carved Wooden King Bed by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "King size 6x6.5 ft",
+   "Hand-carved solid wood",
+   "Grand headboard and footboard",
+   "10-year warranty"
+  ],
+  "image": "/products/7006-1.jpg",
+  "images": [
+   "/products/7006-1.jpg"
+  ]
+ },
+ {
+  "sku": 7007,
+  "name": "Walnut Wood Bed with Cushioned Headboard",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 149999,
+  "oldPrice": null,
+  "stock": 7,
+  "description": "Walnut Wood Bed with Cushioned Headboard by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Queen size 5x6.5 ft",
+   "Walnut wood finish",
+   "Soft leather headboard",
+   "Built-in headboard shelf"
+  ],
+  "image": "/products/7007-1.jpg",
+  "images": [
+   "/products/7007-1.jpg"
+  ]
+ },
+ {
+  "sku": 7008,
+  "name": "Single Upholstered Bed",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 49999,
+  "oldPrice": 59999,
+  "stock": 14,
+  "description": "Single Upholstered Bed by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Single 3.5x6.5 ft",
+   "Soft fabric panels",
+   "Padded headboard",
+   "Easy assembly"
+  ],
+  "image": "/products/7008-1.jpg",
+  "images": [
+   "/products/7008-1.jpg"
+  ]
+ },
+ {
+  "sku": 7009,
+  "name": "3-Drawer Walnut Bedside Table",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 17999,
+  "oldPrice": null,
+  "stock": 21,
+  "description": "3-Drawer Walnut Bedside Table by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "3 smooth drawers",
+   "Rounded walnut finish",
+   "Fits beside any bed"
+  ],
+  "image": "/products/7009-1.jpg",
+  "images": [
+   "/products/7009-1.jpg"
+  ]
+ },
+ {
+  "sku": 7010,
+  "name": "3-Seater Tufted Fabric Sofa",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 129999,
+  "oldPrice": 139999,
+  "stock": 28,
+  "description": "3-Seater Tufted Fabric Sofa by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Charcoal soft fabric",
+   "Button-tufted back",
+   "High-density foam",
+   "Wooden legs"
+  ],
+  "image": "/products/7010-1.jpg",
+  "images": [
+   "/products/7010-1.jpg"
+  ]
+ },
+ {
+  "sku": 7011,
+  "name": "Modular Curved Corner Sofa (Cream)",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 219999,
+  "oldPrice": null,
+  "stock": 7,
+  "description": "Modular Curved Corner Sofa (Cream) by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Seats 6–7",
+   "Rounded modular pieces",
+   "Boucle-style fabric",
+   "Matching ottoman"
+  ],
+  "image": "/products/7011-1.jpg",
+  "images": [
+   "/products/7011-1.jpg"
+  ]
+ },
+ {
+  "sku": 7012,
+  "name": "Fabric Recliner Armchair (Grey)",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 79999,
+  "oldPrice": 89999,
+  "stock": 14,
+  "description": "Fabric Recliner Armchair (Grey) by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Push-back recliner with footrest",
+   "Soft grey fabric",
+   "Extra-thick cushioning"
+  ],
+  "image": "/products/7012-1.jpg",
+  "images": [
+   "/products/7012-1.jpg"
+  ]
+ },
+ {
+  "sku": 7013,
+  "name": "Solid Wood Dining Table (6 Seater)",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 179999,
+  "oldPrice": null,
+  "stock": 21,
+  "description": "Solid Wood Dining Table (6 Seater) by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "6 cushioned chairs included",
+   "Solid sheesham wood",
+   "Natural grain finish"
+  ],
+  "image": "/products/7013-1.jpg",
+  "images": [
+   "/products/7013-1.jpg"
+  ]
+ },
+ {
+  "sku": 7014,
+  "name": "Walnut Coffee Table with Shelf",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 34999,
+  "oldPrice": null,
+  "stock": 28,
+  "description": "Walnut Coffee Table with Shelf by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Solid wood",
+   "Open lower shelf",
+   "Rounded modern design"
+  ],
+  "image": "/products/7014-1.jpg",
+  "images": [
+   "/products/7014-1.jpg"
+  ]
+ },
+ {
+  "sku": 7015,
+  "name": "3-Door Wardrobe with Mirror",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 99999,
+  "oldPrice": 109999,
+  "stock": 7,
+  "description": "3-Door Wardrobe with Mirror by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "3 doors with full-length mirror",
+   "Hanging space, shelves and 3 drawers",
+   "Grey wood finish"
+  ],
+  "image": "/products/7015-1.jpg",
+  "images": [
+   "/products/7015-1.jpg"
+  ]
+ },
+ {
+  "sku": 7016,
+  "name": "L-Shaped Gaming Desk with LED",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 34999,
+  "oldPrice": 39999,
+  "stock": 14,
+  "description": "L-Shaped Gaming Desk with LED by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Large curved L-shape",
+   "RGB LED lighting",
+   "Monitor shelf and headset hook",
+   "CPU stand"
+  ],
+  "image": "/products/7016-1.jpg",
+  "images": [
+   "/products/7016-1.jpg"
+  ]
+ },
+ {
+  "sku": 7017,
+  "name": "Office Computer Table with Drawers",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 24999,
+  "oldPrice": null,
+  "stock": 21,
+  "description": "Office Computer Table with Drawers by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "120cm wide",
+   "2 lockable drawers",
+   "Cherry and black finish"
+  ],
+  "image": "/products/7017-1.jpg",
+  "images": [
+   "/products/7017-1.jpg"
+  ]
+ },
+ {
+  "sku": 7018,
+  "name": "Arched Bookshelf with LED Lights",
+  "brand": "Habitt",
+  "category": "Furniture",
+  "price": 29999,
+  "oldPrice": null,
+  "stock": 28,
+  "description": "Arched Bookshelf with LED Lights by Habitt. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "5 shelves with warm LED lighting",
+   "Modern arched design",
+   "Wall-safe fixing"
+  ],
+  "image": "/products/7018-1.jpg",
+  "images": [
+   "/products/7018-1.jpg"
+  ]
+ },
+ {
+  "sku": 7019,
+  "name": "TV Wall Unit with Marble Panel and LED",
+  "brand": "Interwood",
+  "category": "Furniture",
+  "price": 149999,
+  "oldPrice": null,
+  "stock": 7,
+  "description": "TV Wall Unit with Marble Panel and LED by Interwood. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Fluted wood panels",
+   "Marble-look TV wall",
+   "Warm LED lighting",
+   "Drawers and open shelves"
+  ],
+  "image": "/products/7019-1.jpg",
+  "images": [
+   "/products/7019-1.jpg"
+  ]
+ },
+ {
+  "sku": 7020,
+  "name": "Foldable Laptop Table",
+  "brand": "Generic",
+  "category": "Furniture",
+  "price": 2999,
+  "oldPrice": null,
+  "stock": 14,
+  "description": "Foldable Laptop Table by Generic. Solid, comfortable furniture for home, office and gaming rooms.",
+  "specs": [
+   "Foldable legs",
+   "Cup slot and tablet slot",
+   "Use in bed or on the sofa"
+  ],
+  "image": "/products/7020-1.jpg",
+  "images": [
+   "/products/7020-1.jpg"
+  ]
+ },
+ {
+  "sku": 8001,
+  "name": "Logitech MX Keys S",
+  "brand": "Logitech",
+  "category": "Computer Accessories",
+  "price": 34999,
+  "oldPrice": null,
+  "stock": 24,
+  "description": "Logitech MX Keys S by Logitech. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "Smart backlighting",
+   "Multi-device",
+   "Comfortable typing",
+   "USB-C rechargeable"
+  ],
+  "image": "/products/8001-1.jpg",
+  "images": [
+   "/products/8001-1.jpg"
+  ]
+ },
+ {
+  "sku": 8002,
+  "name": "Logitech K380 Multi-Device",
+  "brand": "Logitech",
+  "category": "Computer Accessories",
+  "price": 9999,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Logitech K380 Multi-Device by Logitech. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "Connect 3 devices",
+   "Compact",
+   "2-year battery"
+  ],
+  "image": "/products/8002-1.jpg",
+  "images": [
+   "/products/8002-1.jpg"
+  ]
+ },
+ {
+  "sku": 8003,
+  "name": "Redragon K552 Mechanical Keyboard (White RGB)",
+  "brand": "Redragon",
+  "category": "Computer Accessories",
+  "price": 9999,
+  "oldPrice": 11999,
+  "stock": 10,
+  "description": "Redragon K552 Mechanical Keyboard (White RGB) by Redragon. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "Mechanical switches",
+   "Rainbow RGB backlight",
+   "Tenkeyless white design",
+   "Anti-ghosting"
+  ],
+  "image": "/products/8003-1.jpg",
+  "images": [
+   "/products/8003-1.jpg"
+  ]
+ },
+ {
+  "sku": 8004,
+  "name": "Logitech MK270 Wireless Keyboard and Mouse",
+  "brand": "Logitech",
+  "category": "Computer Accessories",
+  "price": 6999,
+  "oldPrice": null,
+  "stock": 17,
+  "description": "Logitech MK270 Wireless Keyboard and Mouse by Logitech. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "2.4GHz wireless",
+   "Spill-resistant",
+   "Long battery life"
+  ],
+  "image": "/products/8004-1.jpg",
+  "images": [
+   "/products/8004-1.jpg"
+  ]
+ },
+ {
+  "sku": 8005,
+  "name": "Logitech MX Master 3S",
+  "brand": "Logitech",
+  "category": "Computer Accessories",
+  "price": 32999,
+  "oldPrice": null,
+  "stock": 24,
+  "description": "Logitech MX Master 3S by Logitech. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "8K DPI sensor",
+   "Quiet clicks",
+   "MagSpeed scroll",
+   "Multi-device"
+  ],
+  "image": "/products/8005-1.jpg",
+  "images": [
+   "/products/8005-1.jpg"
+  ]
+ },
+ {
+  "sku": 8006,
+  "name": "Logitech G304 Wireless Mouse",
+  "brand": "Logitech",
+  "category": "Computer Accessories",
+  "price": 8999,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Logitech G304 Wireless Mouse by Logitech. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "HERO sensor",
+   "Lag-free wireless",
+   "250-hour battery"
+  ],
+  "image": "/products/8006-1.jpg",
+  "images": [
+   "/products/8006-1.jpg"
+  ]
+ },
+ {
+  "sku": 8007,
+  "name": "Razer DeathAdder Essential",
+  "brand": "Razer",
+  "category": "Computer Accessories",
+  "price": 7999,
+  "oldPrice": null,
+  "stock": 10,
+  "description": "Razer DeathAdder Essential by Razer. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "Ergonomic gaming mouse",
+   "6400 DPI",
+   "5 programmable buttons"
+  ],
+  "image": "/products/8007-1.jpg",
+  "images": [
+   "/products/8007-1.jpg"
+  ]
+ },
+ {
+  "sku": 8008,
+  "name": "Logitech M331 Silent Plus Mouse (Blue)",
+  "brand": "Logitech",
+  "category": "Computer Accessories",
+  "price": 3999,
+  "oldPrice": null,
+  "stock": 17,
+  "description": "Logitech M331 Silent Plus Mouse (Blue) by Logitech. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "90% less click noise",
+   "Wireless",
+   "Comfortable right-hand shape",
+   "24-month battery"
+  ],
+  "image": "/products/8008-1.jpg",
+  "images": [
+   "/products/8008-1.jpg"
+  ]
+ },
+ {
+  "sku": 8009,
+  "name": "Logitech C920s HD Pro Webcam",
+  "brand": "Logitech",
+  "category": "Computer Accessories",
+  "price": 19999,
+  "oldPrice": null,
+  "stock": 24,
+  "description": "Logitech C920s HD Pro Webcam by Logitech. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "1080p at 30fps",
+   "Privacy shutter",
+   "Stereo mics",
+   "Auto light correction"
+  ],
+  "image": "/products/8009-1.jpg",
+  "images": [
+   "/products/8009-1.jpg"
+  ]
+ },
+ {
+  "sku": 8010,
+  "name": "Ugreen 1080p Webcam with Privacy Cover",
+  "brand": "Ugreen",
+  "category": "Computer Accessories",
+  "price": 7999,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Ugreen 1080p Webcam with Privacy Cover by Ugreen. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "Full HD video",
+   "Built-in mic",
+   "Privacy cover",
+   "USB-C adapter included"
+  ],
+  "image": "/products/8010-1.jpg",
+  "images": [
+   "/products/8010-1.jpg"
+  ]
+ },
+ {
+  "sku": 8011,
+  "name": "Samsung 24\" FHD Monitor",
+  "brand": "Samsung",
+  "category": "Computer Accessories",
+  "price": 39999,
+  "oldPrice": 44999,
+  "stock": 10,
+  "description": "Samsung 24\" FHD Monitor by Samsung. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "24\" IPS, 75Hz",
+   "Borderless design",
+   "Eye saver mode"
+  ],
+  "image": "/products/8011-1.jpg",
+  "images": [
+   "/products/8011-1.jpg"
+  ]
+ },
+ {
+  "sku": 8012,
+  "name": "Dell 27\" IPS Monitor",
+  "brand": "Dell",
+  "category": "Computer Accessories",
+  "price": 69999,
+  "oldPrice": null,
+  "stock": 17,
+  "description": "Dell 27\" IPS Monitor by Dell. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "27\" QHD IPS",
+   "Height-adjustable stand",
+   "USB-C"
+  ],
+  "image": "/products/8012-1.jpg",
+  "images": [
+   "/products/8012-1.jpg"
+  ]
+ },
+ {
+  "sku": 8013,
+  "name": "Xiaomi 34\" Curved Gaming Monitor",
+  "brand": "Xiaomi",
+  "category": "Computer Accessories",
+  "price": 129999,
+  "oldPrice": null,
+  "stock": 24,
+  "description": "Xiaomi 34\" Curved Gaming Monitor by Xiaomi. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "34\" WQHD curved",
+   "180Hz",
+   "1ms response"
+  ],
+  "image": "/products/8013-1.jpg",
+  "images": [
+   "/products/8013-1.jpg"
+  ]
+ },
+ {
+  "sku": 8014,
+  "name": "Ugreen Aluminium Laptop Stand",
+  "brand": "Ugreen",
+  "category": "Computer Accessories",
+  "price": 5999,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Ugreen Aluminium Laptop Stand by Ugreen. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "Adjustable height",
+   "Aluminium",
+   "Better posture"
+  ],
+  "image": "/products/8014-1.jpg",
+  "images": [
+   "/products/8014-1.jpg"
+  ]
+ },
+ {
+  "sku": 8015,
+  "name": "Laptop Cooling Pad",
+  "brand": "Generic",
+  "category": "Computer Accessories",
+  "price": 3999,
+  "oldPrice": null,
+  "stock": 10,
+  "description": "Laptop Cooling Pad by Generic. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "5 quiet fans",
+   "Blue LED",
+   "Adjustable angle"
+  ],
+  "image": "/products/8015-1.jpg",
+  "images": [
+   "/products/8015-1.jpg"
+  ]
+ },
+ {
+  "sku": 8016,
+  "name": "Ugreen 6-in-1 USB-C Hub with Ethernet",
+  "brand": "Ugreen",
+  "category": "Computer Accessories",
+  "price": 8999,
+  "oldPrice": null,
+  "stock": 17,
+  "description": "Ugreen 6-in-1 USB-C Hub with Ethernet by Ugreen. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "4K HDMI",
+   "3 USB-A ports",
+   "Gigabit Ethernet",
+   "100W USB-C pass-through"
+  ],
+  "image": "/products/8016-1.jpg",
+  "images": [
+   "/products/8016-1.jpg"
+  ]
+ },
+ {
+  "sku": 8017,
+  "name": "SanDisk Extreme 1TB Portable SSD",
+  "brand": "SanDisk",
+  "category": "Computer Accessories",
+  "price": 29999,
+  "oldPrice": 34999,
+  "stock": 24,
+  "description": "SanDisk Extreme 1TB Portable SSD by SanDisk. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "1050MB/s read",
+   "Drop and water resistant",
+   "USB-C with USB-A adapter",
+   "Carabiner loop"
+  ],
+  "image": "/products/8017-1.jpg",
+  "images": [
+   "/products/8017-1.jpg"
+  ]
+ },
+ {
+  "sku": 8018,
+  "name": "Kingston 128GB USB Flash Drive",
+  "brand": "Kingston",
+  "category": "Computer Accessories",
+  "price": 2999,
+  "oldPrice": null,
+  "stock": 3,
+  "description": "Kingston 128GB USB Flash Drive by Kingston. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "USB 3.2",
+   "Metal casing",
+   "Key ring"
+  ],
+  "image": "/products/8018.svg",
+  "images": [
+   "/products/8018.svg"
+  ]
+ },
+ {
+  "sku": 8019,
+  "name": "Redragon Large RGB Mouse Pad",
+  "brand": "Redragon",
+  "category": "Computer Accessories",
+  "price": 2999,
+  "oldPrice": null,
+  "stock": 10,
+  "description": "Redragon Large RGB Mouse Pad by Redragon. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "80x30cm",
+   "RGB edge lighting",
+   "Non-slip base"
+  ],
+  "image": "/products/8019.svg",
+  "images": [
+   "/products/8019.svg"
+  ]
+ },
+ {
+  "sku": 8020,
+  "name": "TP-Link Archer C6 WiFi Router",
+  "brand": "TP-Link",
+  "category": "Computer Accessories",
+  "price": 9999,
+  "oldPrice": null,
+  "stock": 17,
+  "description": "TP-Link Archer C6 WiFi Router by TP-Link. Work faster and game better with reliable computer gear.",
+  "specs": [
+   "Dual-band AC1200",
+   "4 antennas",
+   "MU-MIMO",
+   "Easy app setup"
+  ],
+  "image": "/products/8020-1.jpg",
+  "images": [
+   "/products/8020-1.jpg"
+  ]
+ },
+ {
+  "sku": 9001,
+  "name": "iPhone 16 Pro Silicone Case (8 Colours)",
+  "brand": "Apple",
+  "category": "Mobile Accessories",
+  "price": 11999,
+  "oldPrice": null,
+  "stock": 27,
+  "description": "iPhone 16 Pro Silicone Case (8 Colours) by Apple. Protect, mount and power up your phone.",
+  "specs": [
+   "Soft-touch silicone",
+   "MagSafe compatible",
+   "Microfibre lining",
+   "Choose from 8 colours"
+  ],
+  "image": "/products/9001-1.jpg",
+  "images": [
+   "/products/9001-1.jpg"
+  ]
+ },
+ {
+  "sku": 9002,
+  "name": "Spigen Ultra Hybrid Clear Case (iPhone 16)",
+  "brand": "Spigen",
+  "category": "Mobile Accessories",
+  "price": 2999,
+  "oldPrice": 3999,
+  "stock": 6,
+  "description": "Spigen Ultra Hybrid Clear Case (iPhone 16) by Spigen. Protect, mount and power up your phone.",
+  "specs": [
+   "Clear back with black bumper",
+   "Air Cushion corners",
+   "Raised camera and screen edges",
+   "Slim fit"
+  ],
+  "image": "/products/9002-1.jpg",
+  "images": [
+   "/products/9002-1.jpg"
+  ]
+ },
+ {
+  "sku": 9003,
+  "name": "Galaxy S24 Ultra Leather Case with Kickstand",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 3999,
+  "oldPrice": 4999,
+  "stock": 13,
+  "description": "Galaxy S24 Ultra Leather Case with Kickstand by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "Brown PU leather",
+   "Built-in kickstand",
+   "Camera protection",
+   "Slim fit"
+  ],
+  "image": "/products/9003-1.jpg",
+  "images": [
+   "/products/9003-1.jpg"
+  ]
+ },
+ {
+  "sku": 9004,
+  "name": "Spigen EZ Fit Tempered Glass (2 Pack)",
+  "brand": "Spigen",
+  "category": "Mobile Accessories",
+  "price": 1999,
+  "oldPrice": null,
+  "stock": 20,
+  "description": "Spigen EZ Fit Tempered Glass (2 Pack) by Spigen. Protect, mount and power up your phone.",
+  "specs": [
+   "9H hardness",
+   "EZ Fit auto-align tray",
+   "Case friendly",
+   "Bubble-free install"
+  ],
+  "image": "/products/9004-1.jpg",
+  "images": [
+   "/products/9004-1.jpg"
+  ]
+ },
+ {
+  "sku": 9005,
+  "name": "Matte Privacy Glass (3 Pack)",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 1299,
+  "oldPrice": null,
+  "stock": 27,
+  "description": "Matte Privacy Glass (3 Pack) by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "Anti-peeping privacy filter",
+   "Matte anti-fingerprint finish",
+   "9H tempered glass",
+   "3 pieces"
+  ],
+  "image": "/products/9005-1.jpg",
+  "images": [
+   "/products/9005-1.jpg"
+  ]
+ },
+ {
+  "sku": 9006,
+  "name": "Diamond Ring Camera Lens Protector",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 999,
+  "oldPrice": null,
+  "stock": 6,
+  "description": "Diamond Ring Camera Lens Protector by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "Sparkling crystal rings",
+   "Strong adhesion",
+   "Clear tempered glass lenses",
+   "For iPhone Pro models"
+  ],
+  "image": "/products/9006-1.jpg",
+  "images": [
+   "/products/9006-1.jpg"
+  ]
+ },
+ {
+  "sku": 9007,
+  "name": "Baseus Magnetic Car Mount",
+  "brand": "Baseus",
+  "category": "Mobile Accessories",
+  "price": 2499,
+  "oldPrice": null,
+  "stock": 13,
+  "description": "Baseus Magnetic Car Mount by Baseus. Protect, mount and power up your phone.",
+  "specs": [
+   "Strong magnet",
+   "360° rotation",
+   "Dashboard or vent"
+  ],
+  "image": "/products/9007-1.jpg",
+  "images": [
+   "/products/9007-1.jpg"
+  ]
+ },
+ {
+  "sku": 9008,
+  "name": "Ugreen Air Vent Car Holder",
+  "brand": "Ugreen",
+  "category": "Mobile Accessories",
+  "price": 1799,
+  "oldPrice": null,
+  "stock": 20,
+  "description": "Ugreen Air Vent Car Holder by Ugreen. Protect, mount and power up your phone.",
+  "specs": [
+   "One-hand operation",
+   "Fits 4.7–7\" phones",
+   "Stable grip"
+  ],
+  "image": "/products/9008-1.jpg",
+  "images": [
+   "/products/9008-1.jpg"
+  ]
+ },
+ {
+  "sku": 9009,
+  "name": "Magnetic Rotating Phone Stand (MagSafe)",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 2499,
+  "oldPrice": null,
+  "stock": 27,
+  "description": "Magnetic Rotating Phone Stand (MagSafe) by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "Magnetic MagSafe mount",
+   "360° rotation",
+   "Works with non-MagSafe phones using ring",
+   "Aluminium base"
+  ],
+  "image": "/products/9009-1.jpg",
+  "images": [
+   "/products/9009-1.jpg"
+  ]
+ },
+ {
+  "sku": 9010,
+  "name": "Foldable Phone Stand (White)",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 799,
+  "oldPrice": null,
+  "stock": 6,
+  "description": "Foldable Phone Stand (White) by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "Foldable and height-adjustable",
+   "Pocket size",
+   "Multi-angle",
+   "Fits phones and tablets"
+  ],
+  "image": "/products/9010-1.jpg",
+  "images": [
+   "/products/9010-1.jpg"
+  ]
+ },
+ {
+  "sku": 9011,
+  "name": "Phone Pop Grip (Random Designs)",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 499,
+  "oldPrice": null,
+  "stock": 13,
+  "description": "Phone Pop Grip (Random Designs) by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "Expanding grip and stand",
+   "Strong adhesive",
+   "Design chosen at random"
+  ],
+  "image": "/products/9011-1.jpg",
+  "images": [
+   "/products/9011-1.jpg"
+  ]
+ },
+ {
+  "sku": 9012,
+  "name": "SanDisk Extreme PRO 128GB microSD",
+  "brand": "SanDisk",
+  "category": "Mobile Accessories",
+  "price": 4999,
+  "oldPrice": null,
+  "stock": 20,
+  "description": "SanDisk Extreme PRO 128GB microSD by SanDisk. Protect, mount and power up your phone.",
+  "specs": [
+   "Up to 200MB/s read",
+   "4K UHD and A2 ready",
+   "SD adapter included"
+  ],
+  "image": "/products/9012-1.jpg",
+  "images": [
+   "/products/9012-1.jpg"
+  ]
+ },
+ {
+  "sku": 9013,
+  "name": "Samsung EVO Plus 128GB microSD",
+  "brand": "Samsung",
+  "category": "Mobile Accessories",
+  "price": 3999,
+  "oldPrice": null,
+  "stock": 27,
+  "description": "Samsung EVO Plus 128GB microSD by Samsung. Protect, mount and power up your phone.",
+  "specs": [
+   "Up to 130MB/s",
+   "U3, 4K video ready",
+   "Water and shock proof"
+  ],
+  "image": "/products/9013-1.jpg",
+  "images": [
+   "/products/9013-1.jpg"
+  ]
+ },
+ {
+  "sku": 9014,
+  "name": "Ugreen USB-C OTG Adapter Cable",
+  "brand": "Ugreen",
+  "category": "Mobile Accessories",
+  "price": 999,
+  "oldPrice": null,
+  "stock": 6,
+  "description": "Ugreen USB-C OTG Adapter Cable by Ugreen. Protect, mount and power up your phone.",
+  "specs": [
+   "USB-C to USB-A",
+   "Nylon braided cable",
+   "Aluminium shell",
+   "Connect flash drives and keyboards"
+  ],
+  "image": "/products/9014-1.jpg",
+  "images": [
+   "/products/9014-1.jpg"
+  ]
+ },
+ {
+  "sku": 9015,
+  "name": "Waterproof Phone Pouch",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 999,
+  "oldPrice": null,
+  "stock": 13,
+  "description": "Waterproof Phone Pouch by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "IPX8 waterproof",
+   "Touch-screen friendly",
+   "Neck strap"
+  ],
+  "image": "/products/9015-1.jpg",
+  "images": [
+   "/products/9015-1.jpg"
+  ]
+ },
+ {
+  "sku": 9016,
+  "name": "Apple MagSafe Leather Wallet",
+  "brand": "Apple",
+  "category": "Mobile Accessories",
+  "price": 18999,
+  "oldPrice": null,
+  "stock": 20,
+  "description": "Apple MagSafe Leather Wallet by Apple. Protect, mount and power up your phone.",
+  "specs": [
+   "Holds 3 cards",
+   "Magnetic attach",
+   "Find My support"
+  ],
+  "image": "/products/9016-1.jpg",
+  "images": [
+   "/products/9016-1.jpg"
+  ]
+ },
+ {
+  "sku": 9017,
+  "name": "Bluetooth Selfie Remote",
+  "brand": "Generic",
+  "category": "Mobile Accessories",
+  "price": 699,
+  "oldPrice": null,
+  "stock": 27,
+  "description": "Bluetooth Selfie Remote by Generic. Protect, mount and power up your phone.",
+  "specs": [
+   "Works with Android and iPhone",
+   "10m range",
+   "Key-ring size"
+  ],
+  "image": "/products/9017.svg",
+  "images": [
+   "/products/9017.svg"
+  ]
+ },
+ {
+  "sku": 9018,
+  "name": "Aispour Phone Cleaning Kit",
+  "brand": "Aispour",
+  "category": "Mobile Accessories",
+  "price": 1499,
+  "oldPrice": null,
+  "stock": 6,
+  "description": "Aispour Phone Cleaning Kit by Aispour. Protect, mount and power up your phone.",
+  "specs": [
+   "Screen spray and microfibre cloths",
+   "Wet and dry wipes",
+   "Swabs, brushes and air blower",
+   "Storage box"
+  ],
+  "image": "/products/9018-1.jpg",
+  "images": [
+   "/products/9018-1.jpg"
+  ]
+ },
+ {
+  "sku": 9019,
+  "name": "Galaxy SmartTag2",
+  "brand": "Samsung",
+  "category": "Mobile Accessories",
+  "price": 9999,
+  "oldPrice": null,
+  "stock": 13,
+  "description": "Galaxy SmartTag2 by Samsung. Protect, mount and power up your phone.",
+  "specs": [
+   "Find your keys and bags",
+   "Long battery life",
+   "IP67"
+  ],
+  "image": "/products/9019-1.jpg",
+  "images": [
+   "/products/9019-1.jpg"
+  ]
+ },
+ {
+  "sku": 9020,
+  "name": "Apple AirTag",
+  "brand": "Apple",
+  "category": "Mobile Accessories",
+  "price": 11999,
+  "oldPrice": null,
+  "stock": 20,
+  "description": "Apple AirTag by Apple. Protect, mount and power up your phone.",
+  "specs": [
+   "Precision finding",
+   "Replaceable battery",
+   "Water resistant"
+  ],
+  "image": "/products/9020-1.jpg",
+  "images": [
+   "/products/9020-1.jpg"
+  ]
+ }
+]
